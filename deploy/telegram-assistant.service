@@ -1,0 +1,17 @@
+[Unit]
+Description=Telegram Assistant (long polling)
+Documentation=file:/opt/telegram-assistant-bot/telegram-assistant/README.md
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+WorkingDirectory=/opt/telegram-assistant-bot/telegram-assistant
+ExecStart=/usr/bin/php /opt/telegram-assistant-bot/telegram-assistant/bin/poll.php
+Restart=always
+RestartSec=5
+StandardOutput=journal
+StandardError=journal
+
+[Install]
+WantedBy=multi-user.target

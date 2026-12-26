@@ -1,0 +1,3 @@
+# Обслуживание Telegram-ассистента раз в час: чистка временных загрузок,
+# старой истории и заброшенных черновиков.
+17 * * * * /usr/bin/php /opt/telegram-assistant-bot/telegram-assistant/bin/cron.php >> /opt/telegram-assistant-bot/telegram-assistant/data/logs/cron.log 2>&1
